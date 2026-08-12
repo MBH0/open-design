@@ -1,0 +1,19 @@
+{
+  "candidateId": "7388a5f0-e301-439e-b1e2-ae0503c3a37b",
+  "projectId": "c64b01b8-5990-43c8-9d8a-87f598a7644a",
+  "runId": "0d284fb5-f7a2-4b8e-8541-a5dfa0ac77bc",
+  "conversationId": "bcc32f8f-174b-4231-afcb-d0550c10a8ce",
+  "provenance": {
+    "summary": "Detected from docs/sdd/member-account-redesign/specs/member/spec.md after a successful run.",
+    "detectedAt": 1786562725251
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "docs/sdd/member-account-redesign/specs/member/spec.md",
+      "label": "docs/sdd/member-account-redesign/specs/member/spec.md",
+      "size": 3079,
+      "copied": true
+    }
+  ]
+}
